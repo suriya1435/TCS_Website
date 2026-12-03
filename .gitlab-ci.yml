@@ -1,0 +1,8 @@
+
+deploy-pages:
+  stage: deploy
+  script:
+    - echo "Deploying website"
+  pages: true
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
